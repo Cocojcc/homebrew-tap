@@ -1,6 +1,6 @@
 cask "rin" do
-  version "0.6.7"
-  sha256 "21ad367e6fc2922ff9a5365d0585fe65ad8d051a276b9b0f94ce7068fd68d6e7"
+  version "0.6.8"
+  sha256 "8b3b68661a7282a8fb3df244635a1c278d8e1813f7fc71c48ea0ceb88547e13a"
 
   url "https://github.com/Cocojcc/Rin/releases/download/v#{version}/Rin-#{version}.dmg"
   name "Rin"
